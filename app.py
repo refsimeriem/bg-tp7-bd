@@ -70,7 +70,7 @@ def doUpdatePerson():
     conn = mysql.connect()
     cursor = conn.cursor()
   
-    # CORRECTION ICI : 4 %s, et on ne modifie pas l'ID
+    
     cursor.execute("UPDATE person SET nom=%s, prenom=%s, points=%s WHERE id=%s", (nom, prenom, points, id))
 
     conn.commit()
@@ -85,10 +85,9 @@ def form_delete():
 
 @app.route('/deletePerson', methods=['POST'])
 def delete_person():
-    # Attention: votre HTML envoie 'Id' (majuscule)
     person_id = request.form['Id'] 
     
-    conn = mysql.connect() # CORRECTION ICI
+    conn = mysql.connect() 
     cursor = conn.cursor()
     cursor.execute("DELETE FROM person WHERE id=%s", (person_id,))
     conn.commit()
@@ -99,7 +98,7 @@ def delete_person():
 # --- EXO 15 : JSON ---
 @app.route('/dataJson')
 def data_json():
-    conn = mysql.connect() # CORRECTION ICI
+    conn = mysql.connect() 
     cursor = conn.cursor()
     cursor.execute("SELECT * FROM person")
     persons = cursor.fetchall()
