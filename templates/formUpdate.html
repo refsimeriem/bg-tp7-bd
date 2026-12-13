@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Mettre à jour une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="form_container">
+        <h2>Modifier une personne</h2>
+
+        <form action="/updatePerson" method="POST">
+            <div class="form-group">
+                <label for="form_id">id :</label>
+                <input type="text" id="form_id" name="valId" required>
+            </div>
+
+            <div class="form-group">
+                <label for="form_nom">Nom:</label>
+                <input type="text" id="form_nom" name="valNom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="form_prenom">Prénom:</label>
+                <input type="text" id="form_prenom" name="valPrenom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="form_points">Points:</label>
+                <input type="text" id="form_points" name="valPoints" required>
+            </div>
+
+            <div class="btn-group">
+                <!-- Removed the <a> tag here. The button will now just submit the form. -->
+                <button type="submit" class="btn-edit">Modifier</button>
+
+            </div>
+
+        </form>
+        <p><a href="/">Retour à l'accueil</a></p>
+
+    </div>
+</body>
+
+</html>

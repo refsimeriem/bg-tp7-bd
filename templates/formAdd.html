@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Ajouter une personne</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="form_container">
+        <h2>Ajouter une personne</h2>
+
+        <form action="/addPerson" method="POST">
+            <div class="form-group">
+                <label for="nom">Nom:</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="prenom">Prénom:</label>
+                <input type="text" id="prenom" name="prenom" required>
+            </div>
+
+            <div class="form-group">
+                <label for="points">Points:</label>
+                <input type="text" id="points" name="points" required>
+            </div>
+
+
+            <div class="btn-group">
+                <button type="submit" class="btn-inserer">Insérer</button>
+            </div>
+
+        </form>
+        <p><a href="/">Retour à l'accueil</a></p>
+
+    </div>
+</body>
+
+</html>

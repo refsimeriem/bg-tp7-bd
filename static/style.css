@@ -1,0 +1,219 @@
+body {
+    margin: 0;
+    padding: 20px;
+}
+
+#table_container {
+    width: 80%;
+    margin: 40px auto;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+table {
+    width: 100%;
+    font-size: 14px;
+    border-collapse: collapse;
+}
+
+th {
+    background: #0077b6;
+    border: 1px solid #ddd;
+    color: #fff;
+    padding: 8px;
+    text-align: center;
+}
+
+td {
+    padding: 8px;
+    border: 1px solid #ddd;
+}
+
+
+.col_number {
+    text-align: center;
+    width: 60px;
+}
+
+.col_text {
+    text-align: left;
+}
+
+
+
+tfoot td {
+    border: none;
+    font-weight: normal;
+    background-color: #f2f2f2;
+    padding: 10px;
+    color: gray;
+    white-space: nowrap;
+}
+
+#row_count {
+    text-align: left;
+}
+
+.total-cell {
+    text-align: right;
+    white-space: nowrap;
+}
+
+#container_btn {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    margin-top: 10px;
+    gap: 7px;
+}
+
+button {
+    border: none;
+    padding: 8px 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-add {
+    background-color: #28a745;
+}
+
+.btn-consol {
+    background-color: #e9a03a;
+}
+
+.btn-del {
+    background-color: #dc3545;
+}
+
+#row_count {
+    text-align: left;
+}
+
+.total-cell {
+    text-align: left;
+}
+
+.total-cell {
+    text-align: right;
+}
+
+#form_container {
+    width: 400px;
+    margin: 40px auto;
+    padding: 20px 30px;
+    font-family: Arial, sans-serif;
+    background: #fff;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.form-group label {
+    width: 80px;
+    font-weight: normal;
+}
+
+.form-group input {
+    flex: 1;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.btn-group {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.btn-ajouter {
+    background-color: #0077b6;
+    color: #FFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-supprimer {
+    background-color: #0077b6;
+    color: #FFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+#Id {
+
+    flex: 1;
+    padding: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+
+}
+
+.btn-annuler {
+    background-color: #0077b6;
+    color: #FFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-inserer {
+    background-color: #0077b6;
+    color: #FFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-modifier {
+    background-color: rgb(0, 0, 0);
+    color: #FFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}
+
+.btn-edit {
+    background-color: rgb(0, 0, 0);
+    color: #FFFF;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+    cursor: pointer;
+}

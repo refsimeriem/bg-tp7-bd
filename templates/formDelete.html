@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Supprimer des personnes</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="form_container">
+        <h2>Supprimer des personnes</h2>
+
+        <!--
+            Le formulaire envoie les IDs cochés en POST vers /deletePerson
+            (slide 5 : HTTP/Formulaires)
+        -->
+        <form action="/deletePerson" method="POST">
+
+            <label for="Id">ID : </label>
+            <input type="text" id="Id" name="Id" required>
+            <div class="btn-group">
+                <button type="submit" class="btn-supprimer">Supprimer</button>
+                <a href="/" class="btn-annuler">Annuler</a>
+            </div>
+        </form>
+
+        <p><a href="/"> Retour à l'accueil</a></p>
+    </div>
+</body>
+
+</html>

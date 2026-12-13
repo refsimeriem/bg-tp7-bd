@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Données JSON</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+    <div id="table_container">
+        <h2>Données (format JSON)</h2>
+        <pre>{{ persons | tojson(indent=2) }}</pre>
+        <p><a href="/">Retour à l'accueil</a></p>
+    </div>
+</body>
+
+</html>
